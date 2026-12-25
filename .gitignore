@@ -1,0 +1,20 @@
+# venv
+.venv
+
+# .pyc
+*.pyc
+
+# data/
+data/
+
+# tests/assets/
+tests/assets/
+
+# .onnx
+*.onnx
+
+# .pt
+*.pt
+
+# tests/
+tests/
